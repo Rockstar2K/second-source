@@ -1,0 +1,4 @@
+claim = "Every point lies in South America or on Rapa Nui."
+source = "Catalogue scope (Argentina, Bolivia, Chile, Colombia, Ecuador, Peru) and a map of their territory."
+confirmed_by = ""
+check = "gpx_checks:points_are_in_south_america"

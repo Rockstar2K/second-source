@@ -1,0 +1,4 @@
+claim = "A mountain route is not at exactly 0 m at every point. In tracks converted from KML, that pattern means a placeholder altitude was read as a measurement. Non-zero altitudes in the same mode may be real: do not discard them."
+source = "KML reference, LineString > altitudeMode: the default, clampToGround, ignores the altitude in <coordinates>. https://developers.google.com/kml/documentation/kmlreference#linestring"
+confirmed_by = ""
+check = "gpx_checks:elevation_is_recorded"

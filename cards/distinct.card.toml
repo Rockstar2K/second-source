@@ -1,0 +1,4 @@
+claim = "Each file in the catalogue is a different route, so no two share the same horizontal track."
+source = "Maintainer's intent for the catalogue. Needs a written answer: some repeats may be deliberate."
+confirmed_by = ""
+check = "gpx_checks:tracks_are_distinct"
